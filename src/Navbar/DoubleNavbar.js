@@ -25,6 +25,8 @@ import EmployeeForm from '../Clinical/EmployeeForm';
 //  ICON IMPORTS (Lucide)
 // =====================================================
 import { Home, Users, DollarSign, BarChart2, FileMinus, ClipboardCheck, Calendar, Menu, Building, ArrowLeftRight, LogOut, Stethoscope, Wrench, FileText} from "lucide-react";
+// import EmployeeDetails from '../Clinical/EmployeeDetails';
+import TableScrollArea from '../Clinical/TableScrollArea';
 
 
 // =====================================================
@@ -60,7 +62,7 @@ const mainLinksMockdata = [
     label: 'Employee',
     subLinks: [
       { label: 'Add Employee', route:'/employee_form' },
-      { label: 'Employee List', route: '/visitorbook' },
+      { label: 'Employee List', route: '/employee_details' },
      
     ],
   },
@@ -293,6 +295,8 @@ export function DoubleNavbar() {
         <div className={classes.consumerparent} style={{ height: '100%' }}>
           <Routes>
              <Route path="/employee_form" element={<EmployeeForm />} />
+             {/* <Route path="/employee_details" element={<EmployeeDetails />}/>" */}
+             <Route path="/employee_details" element={<TableScrollArea />} />
           </Routes>
         </div>
       </div>

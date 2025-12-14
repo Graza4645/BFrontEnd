@@ -226,7 +226,7 @@ function EmployeeForm() {
 
   return (
     <div className="form-container">
-      <h2 className="form-title">Employee Details</h2>
+      <h2 className="form-title">Add New Employee Details</h2>
 
       <form className="form-grid" onSubmit={handleSubmit}>
         <div className="form-group">
