@@ -1,0 +1,119 @@
+/* ===============================
+   UNIVERSAL TABLE DESIGN
+   =============================== */
+
+.enquiry-table {
+   width: 100%;
+  table-layout: fixed; 
+  border-collapse: separate;   /* Needed for border-radius */
+  border-spacing: 0;
+  background-color: #ffffff;
+  font-size: 11px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   TABLE HEADER
+   =============================== */
+
+.enquiry-table thead th {
+  background-color: #f1f5f9;       /* Universal neutral */
+  color: #1f2937;
+  font-weight: 600;
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+/* Rounded corners for header */
+.enquiry-table thead th:first-child {
+  border-top-left-radius: 10px;
+}
+
+.enquiry-table thead th:last-child {
+  border-top-right-radius: 10px;
+}
+
+/* ===============================
+   TABLE BODY
+   =============================== */
+
+.enquiry-table tbody td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #374151;
+  white-space: nowrap;
+}
+
+/* Zebra rows */
+.enquiry-table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Hover effect */
+.enquiry-table tbody tr:hover {
+  background-color: #eef2ff;
+  transition: background-color 0.2s ease;
+}
+
+/* ===============================
+   STATUS COLORS
+   =============================== */
+
+.enquiry-table .status-active {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.enquiry-table .status-inactive {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* ===============================
+   RESPONSIVE (Horizontal Scroll)
+   =============================== */
+
+.enquiry-table-wrapper {
+  width: 100%;
+  /* overflow-x: auto; */
+  padding-bottom: 6px;
+}
+
+
+.enquiry-table th,
+.enquiry-table td {
+  max-width: 140px;      /* Adjust as needed */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  border: 1px solid #d1d5db;
+}
+
+td {
+  border: 1px solid #e5e7eb;
+}
+
+
+
+.enquiry-table td:nth-child(2),
+.enquiry-table th:nth-child(2) {
+  /* width: 200px; */
+}
+
+
+.enquiry-table td:nth-child(1),
+.enquiry-table th:nth-child(1) {
+  width: 50px;
+}

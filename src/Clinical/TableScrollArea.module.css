@@ -1,0 +1,32 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: #929292;
+  color: white;;
+  transition: box-shadow 150ms ease;
+
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-bottom: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-3));
+  }
+}
+
+
+.scrolled {
+  box-shadow: var(--mantine-shadow-sm);
+}
+
+.table {
+  font-size: 11px;
+  margin: 3px;
+}
+
+td, th {
+  padding: 8px 12px;
+  white-space: nowrap;
+  border: 1px solid #e5e7eb;
+}
